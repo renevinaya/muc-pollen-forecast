@@ -1,0 +1,718 @@
+{
+  "generated": "2026-12-12T11:21:47.827536Z",
+  "location": "DEMUNC",
+  "measurements": [
+    {
+      "polle": "Fungus",
+      "location": "DEMUNC",
+      "data": [
+        {
+          "from": 1797030000,
+          "to": 1797040800,
+          "value": 37.5,
+          "level": "low",
+          "confidence": 1.0,
+          "confidence_within_one": 1.0,
+          "value_low": 37.5,
+          "value_high": 37.5
+        },
+        {
+          "from": 1797062400,
+          "to": 1797073200,
+          "value": 1.9,
+          "level": "low",
+          "confidence": 0.977,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 8.7
+        },
+        {
+          "from": 1797073200,
+          "to": 1797084000,
+          "value": 3.0,
+          "level": "low",
+          "confidence": 0.977,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 12.4
+        },
+        {
+          "from": 1797084000,
+          "to": 1797094800,
+          "value": 2.4,
+          "level": "low",
+          "confidence": 0.977,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 10.4
+        },
+        {
+          "from": 1797094800,
+          "to": 1797105600,
+          "value": 1.7,
+          "level": "low",
+          "confidence": 0.977,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 7.8
+        },
+        {
+          "from": 1797105600,
+          "to": 1797116400,
+          "value": 1.7,
+          "level": "low",
+          "confidence": 0.977,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 8.1
+        },
+        {
+          "from": 1797116400,
+          "to": 1797127200,
+          "value": 1.3,
+          "level": "low",
+          "confidence": 0.949,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 6.5
+        },
+        {
+          "from": 1797127200,
+          "to": 1797138000,
+          "value": 1.2,
+          "level": "low",
+          "confidence": 0.949,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 6.4
+        },
+        {
+          "from": 1797138000,
+          "to": 1797148800,
+          "value": 1.9,
+          "level": "low",
+          "confidence": 0.949,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 8.7
+        },
+        {
+          "from": 1797148800,
+          "to": 1797159600,
+          "value": 3.0,
+          "level": "low",
+          "confidence": 0.932,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 12.6
+        },
+        {
+          "from": 1797159600,
+          "to": 1797170400,
+          "value": 1.8,
+          "level": "low",
+          "confidence": 0.932,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 8.4
+        },
+        {
+          "from": 1797170400,
+          "to": 1797181200,
+          "value": 2.2,
+          "level": "low",
+          "confidence": 0.932,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 9.8
+        },
+        {
+          "from": 1797181200,
+          "to": 1797192000,
+          "value": 2.6,
+          "level": "low",
+          "confidence": 0.932,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 11.3
+        },
+        {
+          "from": 1797192000,
+          "to": 1797202800,
+          "value": 2.5,
+          "level": "low",
+          "confidence": 0.932,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 10.8
+        },
+        {
+          "from": 1797202800,
+          "to": 1797213600,
+          "value": 2.5,
+          "level": "low",
+          "confidence": 0.946,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 10.7
+        },
+        {
+          "from": 1797213600,
+          "to": 1797224400,
+          "value": 2.0,
+          "level": "low",
+          "confidence": 0.946,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 9.2
+        },
+        {
+          "from": 1797224400,
+          "to": 1797235200,
+          "value": 2.8,
+          "level": "low",
+          "confidence": 0.946,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 11.7
+        },
+        {
+          "from": 1797235200,
+          "to": 1797246000,
+          "value": 3.1,
+          "level": "low",
+          "confidence": 0.938,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 12.5
+        },
+        {
+          "from": 1797246000,
+          "to": 1797256800,
+          "value": 2.4,
+          "level": "low",
+          "confidence": 0.938,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 10.2
+        },
+        {
+          "from": 1797256800,
+          "to": 1797267600,
+          "value": 2.0,
+          "level": "low",
+          "confidence": 0.938,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 8.9
+        },
+        {
+          "from": 1797267600,
+          "to": 1797278400,
+          "value": 1.8,
+          "level": "low",
+          "confidence": 0.938,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 8.5
+        },
+        {
+          "from": 1797278400,
+          "to": 1797289200,
+          "value": 1.7,
+          "level": "low",
+          "confidence": 0.938,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 8.1
+        },
+        {
+          "from": 1797289200,
+          "to": 1797300000,
+          "value": 1.6,
+          "level": "low",
+          "confidence": 0.948,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 7.6
+        },
+        {
+          "from": 1797300000,
+          "to": 1797310800,
+          "value": 1.3,
+          "level": "low",
+          "confidence": 0.948,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 6.6
+        },
+        {
+          "from": 1797310800,
+          "to": 1797321600,
+          "value": 1.3,
+          "level": "low",
+          "confidence": 0.948,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 6.5
+        },
+        {
+          "from": 1797321600,
+          "to": 1797332400,
+          "value": 2.5,
+          "level": "low",
+          "confidence": 0.934,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 10.4
+        },
+        {
+          "from": 1797332400,
+          "to": 1797343200,
+          "value": 6.4,
+          "level": "low",
+          "confidence": 0.934,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 23.2
+        },
+        {
+          "from": 1797343200,
+          "to": 1797354000,
+          "value": 3.5,
+          "level": "low",
+          "confidence": 0.934,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 13.6
+        },
+        {
+          "from": 1797354000,
+          "to": 1797364800,
+          "value": 2.2,
+          "level": "low",
+          "confidence": 0.934,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 9.4
+        },
+        {
+          "from": 1797364800,
+          "to": 1797375600,
+          "value": 2.1,
+          "level": "low",
+          "confidence": 0.934,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 9.2
+        },
+        {
+          "from": 1797375600,
+          "to": 1797386400,
+          "value": 1.5,
+          "level": "low",
+          "confidence": 0.886,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 7.3
+        },
+        {
+          "from": 1797386400,
+          "to": 1797397200,
+          "value": 1.5,
+          "level": "low",
+          "confidence": 0.886,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 7.2
+        },
+        {
+          "from": 1797397200,
+          "to": 1797408000,
+          "value": 1.5,
+          "level": "low",
+          "confidence": 0.886,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 7.2
+        },
+        {
+          "from": 1797408000,
+          "to": 1797418800,
+          "value": 1.7,
+          "level": "low",
+          "confidence": 0.878,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 7.8
+        },
+        {
+          "from": 1797418800,
+          "to": 1797429600,
+          "value": 1.5,
+          "level": "low",
+          "confidence": 0.878,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 7.1
+        },
+        {
+          "from": 1797429600,
+          "to": 1797440400,
+          "value": 2.4,
+          "level": "low",
+          "confidence": 0.878,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 9.9
+        },
+        {
+          "from": 1797440400,
+          "to": 1797451200,
+          "value": 2.0,
+          "level": "low",
+          "confidence": 0.878,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 8.6
+        },
+        {
+          "from": 1797451200,
+          "to": 1797462000,
+          "value": 1.5,
+          "level": "low",
+          "confidence": 0.878,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 7.1
+        },
+        {
+          "from": 1797462000,
+          "to": 1797472800,
+          "value": 1.2,
+          "level": "low",
+          "confidence": 0.921,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 6.1
+        },
+        {
+          "from": 1797472800,
+          "to": 1797483600,
+          "value": 1.2,
+          "level": "low",
+          "confidence": 0.921,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 6.1
+        },
+        {
+          "from": 1797483600,
+          "to": 1797494400,
+          "value": 1.2,
+          "level": "low",
+          "confidence": 0.921,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 6.2
+        },
+        {
+          "from": 1797494400,
+          "to": 1797505200,
+          "value": 2.0,
+          "level": "low",
+          "confidence": 0.912,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 8.8
+        },
+        {
+          "from": 1797505200,
+          "to": 1797516000,
+          "value": 3.5,
+          "level": "low",
+          "confidence": 0.912,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 13.5
+        },
+        {
+          "from": 1797516000,
+          "to": 1797526800,
+          "value": 3.5,
+          "level": "low",
+          "confidence": 0.912,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 13.7
+        },
+        {
+          "from": 1797526800,
+          "to": 1797537600,
+          "value": 3.2,
+          "level": "low",
+          "confidence": 0.912,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 12.7
+        },
+        {
+          "from": 1797537600,
+          "to": 1797548400,
+          "value": 2.4,
+          "level": "low",
+          "confidence": 0.912,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 10.2
+        },
+        {
+          "from": 1797548400,
+          "to": 1797559200,
+          "value": 2.1,
+          "level": "low",
+          "confidence": 0.939,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 9.2
+        },
+        {
+          "from": 1797559200,
+          "to": 1797570000,
+          "value": 1.8,
+          "level": "low",
+          "confidence": 0.939,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 8.0
+        },
+        {
+          "from": 1797570000,
+          "to": 1797580800,
+          "value": 2.1,
+          "level": "low",
+          "confidence": 0.939,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 9.1
+        },
+        {
+          "from": 1797580800,
+          "to": 1797591600,
+          "value": 2.6,
+          "level": "low",
+          "confidence": 0.939,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 10.5
+        },
+        {
+          "from": 1797591600,
+          "to": 1797602400,
+          "value": 4.5,
+          "level": "low",
+          "confidence": 0.939,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 16.5
+        },
+        {
+          "from": 1797602400,
+          "to": 1797613200,
+          "value": 4.9,
+          "level": "low",
+          "confidence": 0.939,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 17.8
+        },
+        {
+          "from": 1797613200,
+          "to": 1797624000,
+          "value": 2.8,
+          "level": "low",
+          "confidence": 0.939,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 11.1
+        },
+        {
+          "from": 1797624000,
+          "to": 1797634800,
+          "value": 3.8,
+          "level": "low",
+          "confidence": 0.939,
+          "confidence_within_one": 0.99,
+          "value_low": 0.0,
+          "value_high": 14.2
+        }
+      ]
+    }
+  ],
+  "seasons": [
+    {
+      "polle": "Alnus",
+      "state": "before",
+      "expected_start": "2027-02-02",
+      "basis": "forcing",
+      "earliest": "2027-01-16",
+      "latest": "2027-02-12",
+      "p_start_7d": 0.0
+    },
+    {
+      "polle": "Ambrosia",
+      "state": "before",
+      "expected_start": "2027-08-13",
+      "basis": "baseline"
+    },
+    {
+      "polle": "Artemisia",
+      "state": "before",
+      "expected_start": "2027-07-24",
+      "basis": "baseline"
+    },
+    {
+      "polle": "Betula",
+      "state": "before",
+      "expected_start": "2027-03-30",
+      "basis": "forcing",
+      "earliest": "2027-03-13",
+      "latest": "2027-04-09",
+      "p_start_7d": 0.0
+    },
+    {
+      "polle": "Corylus",
+      "state": "before",
+      "expected_start": "2027-01-27",
+      "basis": "forcing",
+      "earliest": "2027-01-10",
+      "latest": "2027-02-06",
+      "p_start_7d": 0.0
+    },
+    {
+      "polle": "Fraxinus",
+      "state": "before",
+      "expected_start": "2027-03-18",
+      "basis": "forcing",
+      "earliest": "2027-03-01",
+      "latest": "2027-03-28",
+      "p_start_7d": 0.0
+    },
+    {
+      "polle": "Poaceae",
+      "state": "before",
+      "expected_start": "2027-05-12",
+      "basis": "forcing",
+      "earliest": "2027-04-25",
+      "latest": "2027-05-22",
+      "p_start_7d": 0.0
+    },
+    {
+      "polle": "Populus",
+      "state": "before",
+      "expected_start": "2027-02-26",
+      "basis": "forcing",
+      "earliest": "2027-02-09",
+      "latest": "2027-03-08",
+      "p_start_7d": 0.0
+    },
+    {
+      "polle": "Quercus",
+      "state": "before",
+      "expected_start": "2027-04-05",
+      "basis": "forcing",
+      "earliest": "2027-03-19",
+      "latest": "2027-04-15",
+      "p_start_7d": 0.0
+    },
+    {
+      "polle": "Salix",
+      "state": "before",
+      "expected_start": "2027-03-13",
+      "basis": "forcing",
+      "earliest": "2027-02-24",
+      "latest": "2027-03-23",
+      "p_start_7d": 0.0
+    },
+    {
+      "polle": "Urtica",
+      "state": "before",
+      "expected_start": "2027-06-13",
+      "basis": "forcing",
+      "earliest": "2027-05-27",
+      "latest": "2027-06-23",
+      "p_start_7d": 0.0
+    }
+  ],
+  "status": {
+    "degraded": false,
+    "observations": {
+      "last": "2026-12-12T06:00:00",
+      "age_windows": 1,
+      "stale": false,
+      "species": {
+        "Alnus": {
+          "last": "2026-12-12T06:00:00",
+          "age_windows": 1,
+          "stale": false
+        },
+        "Ambrosia": {
+          "last": "2026-12-12T06:00:00",
+          "age_windows": 1,
+          "stale": false
+        },
+        "Artemisia": {
+          "last": "2026-12-12T06:00:00",
+          "age_windows": 1,
+          "stale": false
+        },
+        "Betula": {
+          "last": "2026-12-12T06:00:00",
+          "age_windows": 1,
+          "stale": false
+        },
+        "Corylus": {
+          "last": "2026-12-12T06:00:00",
+          "age_windows": 1,
+          "stale": false
+        },
+        "Fraxinus": {
+          "last": "2026-12-12T06:00:00",
+          "age_windows": 1,
+          "stale": false
+        },
+        "Fungus": {
+          "last": "2026-12-12T06:00:00",
+          "age_windows": 1,
+          "stale": false
+        },
+        "Poaceae": {
+          "last": "2026-12-12T06:00:00",
+          "age_windows": 1,
+          "stale": false
+        },
+        "Populus": {
+          "last": "2026-12-12T06:00:00",
+          "age_windows": 1,
+          "stale": false
+        },
+        "Quercus": {
+          "last": "2026-12-12T06:00:00",
+          "age_windows": 1,
+          "stale": false
+        },
+        "Salix": {
+          "last": "2026-12-12T06:00:00",
+          "age_windows": 1,
+          "stale": false
+        },
+        "Urtica": {
+          "last": "2026-12-12T06:00:00",
+          "age_windows": 1,
+          "stale": false
+        }
+      }
+    },
+    "defaulted": {}
+  }
+}
